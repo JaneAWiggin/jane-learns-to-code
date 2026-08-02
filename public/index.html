@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Port Monitor</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <header class="page-header">
+        <div>
+          <p class="eyebrow">Network visibility</p>
+          <h1>Port Monitor</h1>
+          <p class="subtitle">A live view of configured services from this server.</p>
+        </div>
+        <div class="actions">
+          <p id="checked-at" class="checked-at">Not checked yet</p>
+          <button id="refresh" type="button">Refresh</button>
+        </div>
+      </header>
+      <p id="message" class="message" role="status" aria-live="polite">Loading status...</p>
+      <section id="targets" class="targets" aria-label="Target statuses"></section>
+    </main>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

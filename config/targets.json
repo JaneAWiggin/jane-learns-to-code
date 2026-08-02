@@ -1,0 +1,16 @@
+[
+  {
+    "id": "local-http",
+    "name": "Local HTTP service",
+    "type": "http",
+    "host": "127.0.0.1",
+    "port": 3000,
+    "path": "/"
+  },
+  {
+    "id": "local-ssh",
+    "name": "Local SSH",
+    "type": "tcp",
+    "port": 22
+  }
+]
